@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+.env
+*.pdf
+*.bat
+20260408 텔레, git hub.txt
+신구대학 식단표 홈페이지.txt
+telegram api 활용방법.txt
+1단계_Tkinter
+2단계_Github
+3단계_응용
+웹 크롤링_학교식단_강의자료.pdf
